@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Juan Esteban Carmona</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <video autoplay loop muted playsinline id="video-fondo">
+        <source src="Generación_de_Video_de_Pug_Dibujado.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <nav class="navbar">
+        <div class="logo">J.E. Carmona</div>
+        <ul class="nav-links">
+            <li><a href="#sobre-mi">Sobre Mí</a></li>
+            <li><a href="#portfolio">Portafolio</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div id="welcomeModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>¡Hola!</h2>
+            <p>Bienvenido al portfolio de <strong>Juan Esteban Carmona</strong></p>
+            <p>Desarrollo Web, Python y Automatización.</p>
+            <button id="btn-enter">Ingresar</button>
+        </div>
+    </div>
+
+    <div class="content-wrapper">
+        <header>
+            <h1>Portfolio de <strong>Juan Esteban Carmona</strong></h1>
+            <p class="subtitle">Desarrollador Web Full Stack & Automatización</p>
+        </header>
+
+        <main>
+            <section id="sobre-mi" class="about-section">
+                <h2>Sobre Mí</h2>
+                <div class="about-card">
+                    <p>
+                        Hola, soy <strong>Juan Esteban</strong>, tengo 18 años y vivo en Medellín. 
+                        Me especializo en el desarrollo de software utilizando <strong>Python, JavaScript y herramientas de automatización como n8n</strong>.
+                        Aquí encontrarás una recopilación completa de mis prácticas, proyectos y evolución como programador.
+                    </p>
+                </div>
+            </section>
+
+            <hr class="divider">
+
+            <section id="portfolio">
+                <h2>Mis Proyectos</h2>
+                <p style="margin-bottom: 20px; color: #ccc;">Haz clic en las categorías para ver los proyectos.</p>
+
+                <button class="accordion">Actividades Principales</button>
+                <div class="panel">
+                    <ul class="grid-proyectos">
+                        <li>
+                            <a href="https://github.com/juancarmona721/hoja-de-vida-2" target="_blank">
+                                <strong>Hoja de vida</strong>
+                                <p>Información personal (Ficticia)</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/m1_python_actividad_1" target="_blank">
+                                <strong>10 ejercicios</strong>
+                                <p>Inicios de Python</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/m1_python_actividad_2" target="_blank">
+                                <strong>Animales</strong>
+                                <p>Listas de animales</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/m1_python_actividad_4" target="_blank">
+                                <strong>10 ejercicios</strong>
+                                <p>Diccionarios y listas</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/add_names" target="_blank">
+                                <strong>Estudiantes</strong>
+                                <p>Tablas de nombres</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/actividad_6" target="_blank">
+                                <strong>Guardar CSV</strong>
+                                <p>Manejo de archivos CSV</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/kfc_guard" target="_blank">
+                                <strong>KFC</strong>
+                                <p>Copia KFC con Guard</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/carscrud" target="_blank">
+                                <strong>CARSCRUD</strong>
+                                <p>CRUD Rent Car JS</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/copia-de-alkosto" target="_blank">
+                                <strong>Alkosto</strong>
+                                <p>Replica Maquetación</p>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <button class="accordion">Proyectos externos</button>
+                <div class="panel">
+                    <ul class="grid-proyectos">
+                        <li>
+                            <a href="https://github.com/juancarmona721/TheFitMove" target="_blank"> <strong>Pagina para perfil de gimnasio</strong>
+                                <p>utilidades en js</p>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <button class="accordion">Proyectos Python</button>
+                <div class="panel">
+                    <ul class="grid-proyectos">
+                        <li>
+                            <a href="https://github.com/juancarmona721/crud_asesino" target="_blank">
+                                <strong>CRUD Asesino</strong>
+                                <p>Proyecto Final Python</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/500-lineas" target="_blank">
+                                <strong>Código Largo</strong>
+                                <p>Proyecto de 500 líneas</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/m1_python_moodle_actividad_1" target="_blank">
+                                <strong>Captador Inventarios</strong>
+                                <p>Toma datos de productos</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/m1_python_moodle_actividad_2" target="_blank">
+                                <strong>Visualizador Productos</strong>
+                                <p>Diccionarios y valores</p>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <button class="accordion">Prácticas JavaScript</button>
+                <div class="panel">
+                    <ul class="grid-proyectos">
+                        <li>
+                            <a href="https://github.com/juancarmona721/javascriptS1" target="_blank">
+                                <strong>Semana 1 JS</strong>
+                                <p>Fundamentos básicos</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/javascriptS2" target="_blank">
+                                <strong>Semana 2 JS</strong>
+                                <p>Lógica intermedia</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/javascriptS3" target="_blank">
+                                <strong>Semana 3 JS</strong>
+                                <p>DOM y Eventos</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/semana4Js" target="_blank">
+                                <strong>Semana 4 JS</strong>
+                                <p>APIs y LocalStorage</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/mini-_ejecricio_jsonServer" target="_blank">
+                                <strong>Mini Ejercicio</strong>
+                                <p>JSON Server</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kepler-riwi/Crudventory" target="_blank">
+                                <strong>Crudventory</strong>
+                                <p>CRUD Grupal (Kepler)</p>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <button class="accordion">Ejercicios HTML</button>
+                <div class="panel">
+                    <ul class="grid-proyectos">
+                        <li>
+                            <a href="https://github.com/kepler-riwi/kepler_events_login" target="_blank">
+                                <strong>Login de F1</strong>
+                                <p>Login temático Fórmula 1</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/portfolio_animales" target="_blank">
+                                <strong>Portfolio Animales</strong>
+                                <p>Info personal y JS</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/actividades-html" target="_blank">
+                                <strong>Actividades HTML</strong>
+                                <p>Ejercicios básicos</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/kepler-actrividad1" target="_blank">
+                                <strong>Fórmula 1</strong>
+                                <p>Proyecto en grupo</p>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/juancarmona721/html-proyecto-final" target="_blank">
+                                <strong>Proyecto Final HTML</strong>
+                                <p>Maquetación final</p>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </section>
+
+            <section id="contacto" style="margin-top: 60px; margin-bottom: 60px;">
+                <h2>Contacto</h2>
+                <div class="contact-links">
+                    <a href="https://github.com/juancarmona721" target="_blank" class="btn-social">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <span class="btn-social">
+                        <i class="fas fa-envelope"></i> juancarmona721@gmail.com
+                    </span>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
